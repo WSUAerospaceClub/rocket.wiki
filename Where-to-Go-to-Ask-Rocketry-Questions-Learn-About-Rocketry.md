@@ -5,6 +5,9 @@ https://www.rocketryforum.com/
 Hands down my favorite place to post rocketry questions as well as learning a ton about rockets in general.
 
 A handful of other great sites for questions/learning:
+
 https://www.reddit.com/r/rocketry/
+
 https://forum.nasaspaceflight.com/
+
 http://www.arocketry.net/forum.html
