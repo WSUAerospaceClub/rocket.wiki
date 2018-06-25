@@ -7,7 +7,7 @@ To install the VPN, you can find the installation details here:  http://support.
 
 If for whatever reason you aren’t part of the PC master-race or your computer is acting up, you can access Solidworks in the CAD room at Sloan 249:  Just log into any computer and use the password “xxx” to get you in (no literally, the password is “xxx”).
 
-Tutorials:
+**Tutorials:**
 
 Once you have access to Solidworks, you have a few options to teach yourself the program.  
 
