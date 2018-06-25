@@ -1,13 +1,18 @@
 Solidworks is a powerful Computer-Aided-Design and Drafting (CAD) software that allows you to model any engineering design you can imagine.  As a wSU student you can get the software for free
 
 To install Solidworks, you can find download details here: http://cougs.mme.wsu.edu/
+
 To install the VPN, you can find the installation details here:  http://support.mme.wsu.edu/useful%20bits/WSU-VPN.html
+
 
 If for whatever reason you aren’t part of the PC master-race or your computer is acting up, you can access Solidworks in the CAD room at Sloan 249:  Just log into any computer and use the password “xxx” to get you in (no literally, the password is “xxx”).
 
 Tutorials:
 
 Once you have access to Solidworks, you have a few options to teach yourself the program.  
+
 • ME116:  A course offered through the school that will teach you the ins and outs of the program in 15 weeks.  If you’re in any sort of engineering major, you’ll probably end up taking this class
+
 • The Built-In Solidworks Tutorials. The introduction through lesson three should give you a nice overview of the CAD workflow process.  Don’t worry about simulation or sustainability right away: http://www.solidworks.com/sw/resources/solidworks-tutorials.htm 
+
 • YouTube Videos:  As if it didn’t need to be said.  Searching “Solidworks Tutorials for Beginners” should bring up lots of options.  That being said, this tutorial series (https://www.youtube.com/watch?v=PovLu7Mnhgc&list=PLBQySgtN0yKOhuW0yw3r_AspZkF-8yS8x) is a video walkthrough of the built-in Solidworks tutorials: So if you need someone to walk you through the steps in video form this series should be very helpful.  I’ve also found this YouTube channel to be very helpful as well: (https://www.youtube.com/watch?v=dN1Ub864wks&index=1&list=PLkMYhICFMsGajeARsY7N1t1jhbtMb1poL)
