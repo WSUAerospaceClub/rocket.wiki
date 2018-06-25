@@ -1,4 +1,4 @@
-Solidworks is a powerful Computer-Aided-Design and Drafting (CAD) software that allows you to model any engineering design you can imagine.  As a WSU student you can get the software for free
+Solidworks is a powerful Computer-Aided-Design and Drafting (CAD) software that allows you to model any engineering design you can imagine.  As a WSU student you can get the software for free.
 
 To install Solidworks, you can find download details here: http://cougs.mme.wsu.edu/
 
