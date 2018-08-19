@@ -16,3 +16,10 @@ Once you have access to Solidworks, you have a few options to teach yourself the
 • The Built-In Solidworks Tutorials. The introduction through lesson three should give you a nice overview of the CAD workflow process.  Don’t worry about simulation or sustainability right away: http://www.solidworks.com/sw/resources/solidworks-tutorials.htm 
 
 • YouTube Videos:  As if it didn’t need to be said.  Searching “Solidworks Tutorials for Beginners” should bring up lots of options.  That being said, this tutorial series (https://www.youtube.com/watch?v=PovLu7Mnhgc&list=PLBQySgtN0yKOhuW0yw3r_AspZkF-8yS8x) is a video walkthrough of the built-in Solidworks tutorials: So if you need someone to walk you through the steps in video form this series should be very helpful.  I’ve also found this YouTube channel to be very helpful as well: (https://www.youtube.com/watch?v=dN1Ub864wks&index=1&list=PLkMYhICFMsGajeARsY7N1t1jhbtMb1poL)
+
+**Solidworks Simulations:**
+
+As part of creating rockets from scratch, Solidworks has simulation packages we will be harnessing to check the workmanship/survivability of our design.  Here are tutorials to the simulation types in Solidworks we'll be using:
+
+[Static Testing](https://www.youtube.com/watch?v=LWKKwQxWXWw)
+[Flow Simulation](https://www.youtube.com/watch?v=aRqsRIf0w0M)
