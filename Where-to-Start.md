@@ -2,6 +2,9 @@ If you're new to rocketry, the Handbook of Model Rocketry is a great place to st
 
 https://www.amazon.com/Handbook-Model-Rocketry-7th-Official/dp/0471472425/ref=sr_1_1_sspa?ie=UTF8&qid=1529960237&sr=8-1-spons&keywords=a+handbook+to+rocketry&psc=1
 
+NASA also has a great "Beginner's Guide to Rockets" website that's free, easily accessible, and very comprehensive:
+[https://www.grc.nasa.gov/www/k-12/rocket/shortr.html](https://www.grc.nasa.gov/www/k-12/rocket/shortr.html)
+
 For those of you who want to get started with some programs on your computer, OpenRocket is our favorite rocket simulation program.  Head here to download/check out the program:
 [http://openrocket.info/](http://openrocket.info/)
 
