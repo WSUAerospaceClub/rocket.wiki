@@ -21,6 +21,6 @@ Once you have access to Solidworks, you have a few options to teach yourself the
 
 As part of creating rockets from scratch, Solidworks has simulation packages we will be harnessing to check the workmanship/survivability of our design.  Here are tutorials to the simulation types in Solidworks we'll be using:
 
-[Static Testing](https://www.youtube.com/watch?v=LWKKwQxWXWw)
+[Static Testing](https://www.youtube.com/watch?v=f1Xw_mLBY5s)
 
 [Flow Simulation](https://www.youtube.com/watch?v=aRqsRIf0w0M)
