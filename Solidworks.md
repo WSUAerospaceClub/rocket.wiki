@@ -1,6 +1,6 @@
 Solidworks is a powerful Computer-Aided-Design and Drafting (CAD) software that allows you to model any engineering design you can imagine.  As a WSU student you can get the software for free.
 
-NOTE: Aerospace members, we may have copies of Solidworks available to you that don't involve you having to go through getting a VPN. Talk to your rocket team lead/president about this. If it turns out Solidworks has not donated licenses to the club, you can apply for the club to get 50 licenses here:
+**NOTE:** Aerospace members, we may have copies of Solidworks available to you that don't involve you having to go through getting a VPN. Talk to your rocket team lead/president about this. If it turns out Solidworks has not donated licenses to the club, you can apply for the club to get 50 licenses here:
 [https://www.solidworks.com/solution/job-functions/students](https://www.solidworks.com/solution/job-functions/students)
 
 If this doesn't work, follow these other links to get a free download.
