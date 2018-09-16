@@ -1,4 +1,5 @@
 Video: [https://www.youtube.com/watch?v=GD8_M5aDIuU&t=459s](https://www.youtube.com/watch?v=GD8_M5aDIuU&t=459s)
+
 **NOTE:** You may be able to make OpenRocket without using command prompt by either: 1. Updating your Intel drivers or
  2. Following the instructions found here: 
 [http://wiki.openrocket.info/Downloading_%26_Installing](http://wiki.openrocket.info/Downloading_%26_Installing)
